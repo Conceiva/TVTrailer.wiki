@@ -44,8 +44,8 @@ Fully functional and ready for use / testing.
 * User selectable feature of 480P, 720P or 1080P quality trailers (if available, otherwise best quality available)
 * Automatically move trailers to designated location (i.e. NAS, local disk etc.)
 * Option for how many TV Shows to keep for each category (1-100) or unlimited
-* Automatic skipping of TV Shows with no trailer file
-* Configuration setting for origin country
+* Automatic skipping of TV Shows with no trailer files
+* Configuration setting for the TV Shows preferred origin country
 * Automatic Kodi database search for existing episodes and actor information
 * Option to set output trailer output format to mp4 or mkv 
 * Full detailed logfile
