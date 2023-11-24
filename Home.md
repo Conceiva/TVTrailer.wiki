@@ -1,0 +1,67 @@
+Welcome to the Mezzmo TV Show Trailers wiki!
+
+# Welcome to the Mezzmo TV Show Trailers Channel wiki!
+
+## A brand new Mezzmo channel with a client / server architecture based upon the [Mezzmo Movie Trailers 2 Channel](https://github.com/Conceiva/MovieTrailer/wiki)
+
+**This Wiki page is still under construction.  Please check back often for the latest updates**
+
+### Overview
+
+[Mezzmo Windows](http://www.conceiva.com/products/mezzmo/default.asp) is a powerful and flexible media server that lets you stream all your media (videos, music and photos) to your devices and web inside your home and outside your home. Install it onto your PC or laptop and start streaming all your files in minutes!  
+
+The Mezzmo TV Show Trailers Channel 2 is database driven, is much faster than normal channels which pull data directly from the Internet , provides for local high quality trailer downloads and many other unique features.  The client can run in a scheduled batch mode, to download new trailers and update the trailer database,  making this totally hands free.   
+
+[Mezzmo channels](http://www.mezzmo.com/wiki/doku.php?id=adding_channels) are server side solutions which can provide extended functionality to all Mezzmo clients without adding any software or making any changes to the clients.  These include Kodi, Roku, Android and other Mezzmo clients.  
+
+This new Mezzmo Movie TV Show Trailers channel, like the original version, is powered by [The Movie Database](https://www.themoviedb.org) (TMDB).  It will download, via the client, high quality trailers for the 4 major TMDB movie categories:
+
+[Popular](https://www.themoviedb.org/tv) <br>
+[Airing Today](https://www.themoviedb.org/tv/airing-today) <br>
+[Currently airing](https://www.themoviedb.org/tv/on-the-air) <br>
+[Top Rated](https://www.themoviedb.org/tv/top-rated) <br>
+
+
+You might be wondering what makes this different than other trailer solutions ?  This is a server driven solution which provides an unparalleled level of automation and doesn't requires touching each client to install and maintain software.  When accessing the Mezzmo TV Show Trailers Channel via a Kodi client running the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki)n, you can even launch directly into playing a Mezzmo TV Show Trailers channel movie directly from the context menu.  The Mezzmo Kodi addon searches your Kodi database and presents a Play From Mezzmo option to view all episodes and pull the actor information from your Kodi library. if the TV Show series is in your library.  The is an unparalleled level of Kodi integration.     
+
+
+***
+
+### What's New ?
+
+Updated November 25, 2023
+
+- v2.0.0 Initial production release <br>
+Fully functional and ready for use / testing.
+
+***
+
+
+### Features
+
+* Get current TMDB TV Show trailer information for Popular, Airing Today, Currently Airing and Top Rated TV Shows
+* Download TV Show trailers and TV Show artwork for local playback through your Mezzmo server
+* User selectable feature of 480P, 720P or 1080P quality trailers (if available, otherwise best quality available)
+* Automatically move trailers to designated location (i.e. NAS, local disk etc.)
+* Option for how many TV Shows to keep for each category (1-100) or unlimited
+* Automatic skipping of TV Shows with no trailer file
+* Configuration setting for origin country
+* Automatic Kodi database search for existing episodes and actor information
+* Option to set output trailer output format to mp4 or mkv 
+* Full detailed logfile
+* Full Mezzmo TV Show Trailers Channel statistics
+* Check and remove orphaned TV show trailer files 
+* CSV export of trailer information and checker history 
+* Command line backups of Mezzmo Trailer Channel database
+* User ability to clear trailer information by TV Show category 
+
+
+<br>
+<br>
+<br>
+
+Powered by TMDB
+
+
+![tmdb](https://github.com/Conceiva/MovieTrailer/assets/63779136/1f65376d-2a70-4337-a0c7-a4899164b0a8)
+
