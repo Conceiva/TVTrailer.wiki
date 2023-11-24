@@ -10,7 +10,8 @@ Here are the 4 dynamic folders from the TMDB TV Show categories
 
 Clicking on Popular TV Shows brings up the normal Kodi listitems in whatever skin, view mode and sort method you choose. 
 
-![Uploading library1.jpg…]()
+
+![library1](https://github.com/Conceiva/TVTrailer/assets/63779136/aa79f254-ffcf-4adf-abb5-d43956ebea0d)
 
 
 Full metadata is available, via Kodi's Information button, for the underlying TV Show series for the trailer along with the standard play button to view the TV Show trailer.  Note that the TMDB website generally does mot provide the cast information for TV Series so you may see something like this. 
@@ -22,21 +23,21 @@ However, with the Kodi integration you will see the cast information if the TV S
 ![library8](https://github.com/Conceiva/TVTrailer/assets/63779136/cd42b96b-c4df-47d5-8831-f76feb38feb1)
 
 
-Clicking on the context menu you will see an option to show all episodes from Mezzmo option (versions 1.1.9.7 / 2.1.9.7 and higher of the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki)) if the movie is found in your Kodi library.  This could likely be the case for Popular and Top Rated movies.  Airing Today and Currently Airing and Upcoming are less likely to be found.  This is also an easy way to know if you already have the movie or not.
+Clicking on the context menu you will see an option to show all episodes from Mezzmo option (versions 1.1.9.7 / 2.1.9.7 and higher of the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki)) if the TV Show series is found in your Kodi library.  This could likely be the case for Popular and Top Rated series.  Airing Today and Currently Airing are less likely to be found.  This is also an easy way to know if you already have the TV series or not.
 
 ![library3](https://github.com/Conceiva/TVTrailer/assets/63779136/7eb27247-5703-433a-b66a-b72a0061b9b0)
 
 
-![library6](https://github.com/Conceiva/MovieTrailer/assets/63779136/91fd0b72-be3c-4e50-ba51-181e4ef26022)
-
 
 <br>
 
-When you select the Mezzmo Movie Set option the Mezzmo Kodi addon will return a listing of movies in that series which are already a part of your Mezzmo library.
+When you select the Mezzmo Show TV Episodes option the Mezzmo Kodi addon will return a listing of episodes in that series which are already a part of your Mezzmo library.  You will see the resume playback, play indicator and have your normal full metadata for each episode.
 
+![library7](https://github.com/Conceiva/TVTrailer/assets/63779136/f2fa2297-3ed4-462c-99d4-87019c4055e6)
 
-![library7](https://github.com/Conceiva/MovieTrailer/assets/63779136/a239e7c9-5854-4c6d-9367-63b7fa3f3a0a)
+Here is the information for season 1 episode 1.
 
+![library9](https://github.com/Conceiva/TVTrailer/assets/63779136/25a74d95-bfe8-4a98-a4f8-c9974367a3d5)
 
 
 
