@@ -25,8 +25,6 @@ Another question which often arises is that since Python, YT-DLP and ffmpeg all 
 <br>
 
 
-<br>
-
 ### Screen Output & Stats
 
 When you run the Mezzmo TV Shows Trailers Channel, I've tried to balance what is written to the screen vs. what is logged to the Logfile setting in the configuration file.  The logfile will contain a lot more information and I may add a debug setting / option in the future for much more information to be written to the logfile.  As well as you can expect a few more tweaks and enhancements to the logfile logging in the next few releases.
