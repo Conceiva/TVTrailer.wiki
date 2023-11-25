@@ -31,7 +31,7 @@ The client comes with a [sample configuration file](https://github.com/Conceiva/
 **1.** If you are also running the [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki) for high quality local trailers, it is highly recommended to use a different trailer location folder for the Mezzmo TV Show Trailers channel client. <br>
 **2.** The Mezzmo TV Show Trailers Channel client does not have a utility to change existing downloaded trailers from one format to another.  If you change the format setting after you have been running for a while, run a clean all command to delete the old trailers and then run the trailers command to download new ones in the updated proper.    <br>
 
-<br><br>
+<br>
 
 ### Server Configuration
 
@@ -41,7 +41,7 @@ After setting up and running the client, you will install the server folder onto
 
 ![settings2](https://github.com/Conceiva/TVTrailer/assets/63779136/410fe426-6875-453f-92b9-a9ab54f8c397)
 
-
+<br>
 
 The server has a small number of settings. <br>
 
