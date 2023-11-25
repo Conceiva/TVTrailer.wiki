@@ -43,7 +43,7 @@ Fully functional and ready for use / testing.
 * Download TV Show trailers and TV Show artwork for local playback through your Mezzmo server
 * User selectable feature of 480P, 720P or 1080P quality trailers (if available, otherwise best quality available)
 * Automatically move trailers to designated location (i.e. NAS, local disk etc.)
-* Option for how many TV Shows to keep for each category (1-100) or unlimited
+* Option for how many TV Show trailers to keep for each category (1-100) or unlimited
 * Automatic skipping of TV Shows with no trailer files
 * Configuration setting for the TV Shows preferred origin country
 * Automatic Kodi database search for existing episodes and actor information
@@ -52,7 +52,7 @@ Fully functional and ready for use / testing.
 * Full Mezzmo TV Show Trailers Channel statistics
 * Check and remove orphaned TV show trailer files 
 * CSV export of trailer information and checker history 
-* Command line backups of Mezzmo Trailer Channel database
+* Command line backups of Mezzmo TV Show Trailers Channel database
 * User ability to clear trailer information by TV Show category 
 
 
