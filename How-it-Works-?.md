@@ -2,7 +2,7 @@
 
 Updated November 24, 2023
 
-[Mezzmo](http://www.conceiva.com/products/mezzmo/default.asp) is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! The Mezzmo Trailer Checker is a tool designed to work with Mezzmo and the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) to enrich your viewing experience and make it much easier to manage local movie trailers.  
+[Mezzmo](http://www.conceiva.com/products/mezzmo/default.asp) is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! The Mezzmo Trailer Checker is a tool designed to work with Mezzmo and the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) to enrich your viewing experience and make it much easier to manage TV Show trailers.  
 
 ![tvshow_trailer_channel](https://github.com/Conceiva/TVTrailer/assets/63779136/c86cd107-1ae9-4f62-9292-3bc38e7b85cf)
 
