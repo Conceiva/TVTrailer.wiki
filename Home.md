@@ -29,6 +29,12 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
+December 17, 2023
+
+- v1.0.2 Improved automation update <br>
+Added feature to trim database history table to 1000 lines and the logfile to 15000 lines automatically getting to 100% completely maintenance free running when running as a scheduled task <br>
+Modified the total fetch counter to be for the last 30 days to align to the automatic pruning of the history table <br>
+
 December 4, 2023
 
 - v1.0.1 Bug fix and feature update <br>
