@@ -29,7 +29,14 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-December 17, 2023
+August 18, 2024
+
+- v1.0.3 Bug fixes <br>
+Fixed API key issue causing 401 errors from TMDB  <br>
+Updated yt-dlp.exe to a new version to fix other You Tube errors  <br>
+Updated format parsing to handle newer You Tube formats  <br>
+
+December 18, 2023
 
 - v1.0.2 Improved automation update <br>
 Added feature to trim database history table to 1000 lines and the logfile to 15000 lines automatically getting to 100% completely maintenance free running when running as a scheduled task <br>
