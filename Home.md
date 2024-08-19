@@ -29,7 +29,14 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-August 18, 2024
+August 19, 2024
+
+- v1.0.4 Bug fix and feature update <br>
+Updated yt-dlp.exe to eliminate warning messages <br>
+Added automatic yt-dlp.exe update checking/updating to the latest version <br>
+Added setting to limit the maximum number of new trailers per category to fetch per run <br>
+
+March 29, 2024
 
 - v1.0.3 Bug fixes <br>
 Fixed API key issue causing 401 errors from TMDB  <br>
