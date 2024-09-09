@@ -29,6 +29,12 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
+September 9, 2024
+
+- v1.0.5 Bug fix update <br> 
+Fixed a bug where the Airing Today and Currently Airing TV Show categories were not honoring the configuration trailer keep limit setting. <br>
+Fixed a bug where an exception error would occur if a trailer file being deleted, during the limit checking, didn't exist on disk and had a non-ASCII character in the file name which couldn't be encoded by the local computer code page.  This would cause the number of trailers to exceed the config file limit setting.  <br>
+
 August 19, 2024
 
 - v1.0.4 Bug fix and feature update <br>
