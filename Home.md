@@ -14,7 +14,7 @@ The Mezzmo TV Show Trailers Channel is database driven, is much faster than norm
 
 [Mezzmo channels](http://www.mezzmo.com/wiki/doku.php?id=adding_channels) are server side solutions which can provide extended functionality to all Mezzmo clients without adding any software or making any changes to the clients.  These include Kodi, Roku, Android and other Mezzmo clients.  
 
-This new Mezzmo Movie TV Show Trailers channel, like the original version, is powered by [The Movie Database](https://www.themoviedb.org) (TMDB).  It will download, via the client, high quality trailers for the 4 major TMDB movie categories:
+This new Mezzmo TV Show Trailers channel, like the original version, is powered by [The Movie Database](https://www.themoviedb.org) (TMDB).  It will download, via the client, high quality trailers for the 4 major TMDB movie categories:
 
 [Popular](https://www.themoviedb.org/tv) <br>
 [Airing Today](https://www.themoviedb.org/tv/airing-today) <br>
