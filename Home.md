@@ -29,29 +29,36 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
+October 21, 2024
+
+- **v1.0.6 Bug fix and feature update <br>**
+Fixed new fetch counter limit bug where limit could be reached incorrectly  <br>
+Updated client code to support Windows 64 exe format  <br>
+Added Windows x64 release format for client along with native Python <br>
+
 September 9, 2024
 
-- v1.0.5 Bug fix update <br> 
+- **v1.0.5 Bug fix update** <br> 
 Fixed a bug where the Airing Today and Currently Airing TV Show categories were not honoring the configuration trailer keep limit setting. <br>
 Fixed a bug where an exception error would occur if a trailer file being deleted, during the limit checking, didn't exist on disk and had a non-ASCII character in the file name which couldn't be encoded by the local computer code page.  This would cause the number of trailers to exceed the config file limit setting.  <br>
 
 August 19, 2024
 
-- v1.0.4 Bug fix and feature update <br>
+- **v1.0.4 Bug fix and feature update** <br>
 Updated yt-dlp.exe to eliminate warning messages <br>
 Added automatic yt-dlp.exe update checking/updating to the latest version <br>
 Added setting to limit the maximum number of new trailers per category to fetch per run <br>
 
 March 29, 2024
 
-- v1.0.3 Bug fixes <br>
+- **v1.0.3 Bug fixes** <br>
 Fixed API key issue causing 401 errors from TMDB  <br>
 Updated yt-dlp.exe to a new version to fix other You Tube errors  <br>
 Updated format parsing to handle newer You Tube formats  <br>
 
 December 18, 2023
 
-- v1.0.2 Improved automation update <br>
+**- **v1.0.2 Improved automation update <br>
 Added feature to trim database history table to 1000 lines and the logfile to 15000 lines automatically getting to 100% completely maintenance free running when running as a scheduled task <br>
 Modified the total fetch counter to be for the last 30 days to align to the automatic pruning of the history table <br>
 
@@ -75,7 +82,8 @@ Modified the total fetch counter to be for the last 30 days to align to the auto
 * Check and remove orphaned TV show trailer files 
 * CSV export of trailer information and checker history 
 * Command line backups of Mezzmo TV Show Trailers Channel database
-* User ability to clear trailer information by TV Show category 
+* User ability to clear trailer information by TV Show category
+* Client software now available in both native Python and Windows x64 exe formats - **New** 
 
 
 <br>
