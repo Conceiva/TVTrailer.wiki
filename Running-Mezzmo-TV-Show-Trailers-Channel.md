@@ -1,4 +1,4 @@
-Last updated November 25, 2023
+Last updated October 21, 2024
 
 The Mezzmo TV Show Trailers Channel client is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -26,6 +26,7 @@ The Mezzmo TV show Trailers Channel has a small set of commands to operate the t
 **Example use**: 
 
 tvshow_trailers.py trailers all <br>
+tvshow_trailers.exe trailers all <br>
 
 <br>
     
